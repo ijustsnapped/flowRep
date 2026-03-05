@@ -24,9 +24,18 @@ If you have a FlowRepository dataset ID (like `FR-FCM-Z2SS`), this script will:
    cd flowRep
    ```
 
-2. Install the required Python packages:
+2. Create a conda environment and install dependencies:
    ```
+   conda create -n flowrep python=3.10 -y
+   conda activate flowrep
    pip install -r requirements.txt
+   ```
+
+   > **What is conda?** Conda is a tool that creates isolated Python environments so packages don't conflict with each other. If you don't have conda installed, get it from [Miniconda](https://docs.conda.io/en/latest/miniconda.html) (the lightweight option) or [Anaconda](https://www.anaconda.com/download).
+
+3. Every time you open a new terminal to use this script, activate the environment first:
+   ```
+   conda activate flowrep
    ```
 
 ## Usage
